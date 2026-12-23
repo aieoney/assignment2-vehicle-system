@@ -31,3 +31,7 @@ java Main
 Inheritance helped me reduce repeated code. The Vehicle class stores common information like brand and year. Car, Motorcycle, and Truck inherit from Vehicle.
 
 Method overriding helped me make startEngine() and stopEngine() work differently for each vehicle. One challenge was understanding access modifiers. I learned that protected fields can be accessed by subclasses, while default access is limited to the same package.
+
+## UML Class Diagram
+
+![UML Diagram](docs/screen/uml-diagram.png)
